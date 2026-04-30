@@ -14,7 +14,7 @@ clawgraph render --workspace ~/.openclaw/workspace --out graph.html
 open graph.html
 ```
 
-![demo](docs/demo.png)
+![demo](docs/demo.gif)
 
 </div>
 
